@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1><i class="fa-solid fa-cloud-sun"></i> Smart Weather App</h1>
+
+    <p id="dateTime"></p>
+
+    <div class="search-box">
+
+        <input
+        type="text"
+        id="city"
+        placeholder="Enter City">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <p id="loading"></p>
+
+    <div class="weather-card">
+
+        <img
+        id="weatherIcon"
+        src=""
+        alt="Weather Icon">
+
+        <h2 id="cityName"></h2>
+
+        <h1 id="temperature"></h1>
+
+        <h3 id="description"></h3>
+
+        <div class="details">
+
+            <div class="box">
+
+                <i class="fa-solid fa-droplet"></i>
+
+                <p>Humidity</p>
+
+                <h3 id="humidity"></h3>
+
+            </div>
+
+            <div class="box">
+
+                <i class="fa-solid fa-wind"></i>
+
+                <p>Wind Speed</p>
+
+                <h3 id="wind"></h3>
+
+            </div>
+
+        </div>
+
+        <div class="advice-box">
+
+            <h3>Health Advice</h3>
+
+            <p id="advice"></p>
+
+        </div>
+
+        <div class="history-box">
+
+            <h3>Recent Searches</h3>
+
+            <ul id="historyList"></ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
